@@ -1,6 +1,6 @@
 # Hi, I'm Jan Aevan R. Calacday 👋
 
-I’m an Information Technology student who enjoys exploring technology and building practical solutions. I’m eager to keep learning and growing through hands-on projects and new challenges.
+I’m a 2nd Year Information Technology student who enjoys exploring technology and building practical solutions. I’m eager to keep learning and growing through hands-on projects and new challenges.
 
 ## 🎓 Education
 **Bachelor of Science in Information Technology**  
